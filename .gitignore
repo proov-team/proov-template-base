@@ -1,0 +1,26 @@
+# Environment
+.env
+.env.local
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Node
+node_modules/
+dist/
+build/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# Large or generated data — keep the repo reviewable; document how to
+# regenerate large artifacts in README.md instead of committing them
+data/processed/*
+!data/processed/.gitkeep
+*.log
