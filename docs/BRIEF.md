@@ -2,7 +2,7 @@
 
 This is the working reference for your team while you build — the deadline,
 the milestones, and what "done" actually means, all in one place instead of
-scattered across the briefing you watched on projectstudy.in.
+scattered across the briefing you watched on ProoV.
 
 ## The deliverable
 

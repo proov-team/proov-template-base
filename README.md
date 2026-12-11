@@ -1,4 +1,4 @@
-[![ProoV](https://img.shields.io/badge/ProoV-Project-6C5CE7)](https://projectstudy.in)
+[![ProoV](https://img.shields.io/badge/ProoV-Project-6C5CE7)](https://goproov.com)
 
 # {{PROJECT_TITLE}}
 
@@ -6,7 +6,7 @@
 
 This repository is the starting point for a **ProoV Group Project** — a
 real, company-grade challenge completed by a team on
-[projectstudy.in](https://projectstudy.in). ProoV is a virtual
+[goproov.com](https://goproov.com). ProoV is a virtual
 work-experience platform: companies (or, for case studies, publicly
 available company data) set the brief, a team works it over several weeks
 using their own tools, and the finished repository is what gets graded.
@@ -59,4 +59,4 @@ than one that claims a finished product._
 
 ---
 
-Built as part of a [ProoV](https://projectstudy.in) Group Project.
+Built as part of a [ProoV](https://goproov.com) Group Project.
